@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ROG Power Switch
+Comment=Switch between Battery, Balanced, and Performance profiles on ASUS ROG laptops
+Exec=rog-power-switch
+Icon=battery
+Terminal=false
+Type=Application
+Categories=System;Settings;HardwareSettings;
+Keywords=power;profile;asus;rog;nvidia;prime;battery;
